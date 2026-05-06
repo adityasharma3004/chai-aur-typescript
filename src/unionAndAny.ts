@@ -19,3 +19,4 @@ for (let order of orders) {
 
 
 console.log(currentOrder);
+console.log(currentOrder);
