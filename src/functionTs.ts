@@ -1,4 +1,4 @@
-function makeChai(type: string; cups: number) {
+function makeChai(type: string, cups: number) {
     console.log(`Making ${cups} cups of ${type}`)
 }
 makeChai("masala", 2)
@@ -6,6 +6,9 @@ makeChai("masala", 2)
 
 function getChaiPrice(): number {
     return 34
+}
+const getPrice = (): number => {
+    return 50
 }
 
 
@@ -15,7 +18,7 @@ function makeOrder(order: string) {
     return order
 }
 
-
+// Function which does not return any useful value.
 function logChai(): void {
     console.log("Chai is ready")
 }
