@@ -3,26 +3,22 @@ const chai = {
     price: 20,
     isHot: true
 }
-
 // {
 //     name:string;
 //     price:number;
 //     isHot:boolean;
 // }
+
 let tea: {
     name: string;
     price: number;
     isHot: boolean;
 }
-
 tea = {
     name: "ginger tea",
     price: 20,
     isHot: true
 }
-
-
-
 
 type Tea = {
     name: string;

@@ -1,5 +1,3 @@
-
-
 function getChai(kind: string | number) {
     if (typeof kind === "string") {
         return `Making ${kind} chai...`
@@ -86,4 +84,10 @@ function makeChai(order: Chai) {
             return `Ginger chai`
             break;
     }
-}   
+}
+
+function brew(order: masalaChai | gingerChai) {
+    if ("spiceLevel" in order) {
+        return "Masala chai"
+    }
+}
